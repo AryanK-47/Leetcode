@@ -1,19 +1,18 @@
 class Solution {
 public:
     bool canConstruct(string ransomNote, string magazine) {
-        unordered_map<char, int> freq;
+        
 
-        for(char c : magazine) {
-            freq[c]++;
+        int frq[26]={0};
+        for(char c:magazine){
+            frq[c-'a']++;
         }
+        for(char c:ransomNote){
+            frq[c-'a']--;
 
-        for(char c : ransomNote) {
-            if(freq[c] == 0)
-                return false;
-
-            freq[c]--;
+            if(frq[c-'a']<0)return false;
         }
-
+        
         return true;
     }
 };
