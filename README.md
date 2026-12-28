@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0071-simplify-path](https://github.com/AryanK-47/Leetcode/tree/master/0071-simplify-path) |
 | [0127-word-ladder](https://github.com/AryanK-47/Leetcode/tree/master/0127-word-ladder) |
 | [0242-valid-anagram](https://github.com/AryanK-47/Leetcode/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/AryanK-47/Leetcode/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/AryanK-47/Leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/AryanK-47/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0402-remove-k-digits](https://github.com/AryanK-47/Leetcode/tree/master/0402-remove-k-digits) |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/AryanK-47/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0127-word-ladder](https://github.com/AryanK-47/Leetcode/tree/master/0127-word-ladder) |
 | [0242-valid-anagram](https://github.com/AryanK-47/Leetcode/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/AryanK-47/Leetcode/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/AryanK-47/Leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/AryanK-47/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/AryanK-47/Leetcode/tree/master/0409-longest-palindrome) |
